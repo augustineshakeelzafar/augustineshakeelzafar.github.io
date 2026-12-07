@@ -7,37 +7,37 @@
   <meta name="description" content="Official Courses & Training by Augustine Shakeel Zafar — Cybersecurity & AI Educator, Founder of Shakeel Zafar Production in Lahore, Pakistan." />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    html { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
     body { background: #070b14; color: #e2e8f0; line-height: 1.6; }
     a { text-decoration: none; color: inherit; }
     .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 
-    /* Top Navbar */
+    /* Clean Top Bar (No Menu Links) */
     header {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(7, 11, 20, 0.96);
+      background: #070b14;
       border-bottom: 1px solid rgba(56, 189, 248, 0.2);
     }
-    .nav-bar { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; height: 62px; }
     .brand { font-size: 1.25rem; font-weight: 800; color: #38bdf8; }
     .brand span { color: #ffffff; }
-    .menu { display: flex; gap: 26px; font-size: 0.94rem; font-weight: 600; color: #cbd5e1; }
-    .menu a:hover { color: #38bdf8; }
+    .top-wa {
+      background: #22c55e; color: #052e16; font-weight: 700;
+      padding: 8px 16px; border-radius: 99px; font-size: 0.86rem;
+    }
 
     /* Cover Banner */
     .cover-wrap { width: 100%; background: #070b14; }
     .cover-wrap img { width: 100%; height: auto; display: block; }
 
-    /* About / Profile Section */
-    section, footer { scroll-margin-top: 76px; }
-    .about-sec { padding: 30px 0 16px; }
+    /* Short Intro Box */
+    .about-sec { padding: 28px 0 14px; }
     .profile-box {
       background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.28);
       border-radius: 18px; padding: 26px 30px;
       display: flex; flex-wrap: wrap; align-items: center; gap: 24px;
     }
     .avatar {
-      width: 120px; height: 120px; border-radius: 50%;
+      width: 115px; height: 115px; border-radius: 50%;
       border: 3px solid #38bdf8; overflow: hidden; flex-shrink: 0;
     }
     .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -50,45 +50,46 @@
     }
     h1 { font-size: 2rem; font-weight: 800; color: #ffffff; margin-bottom: 6px; }
     h1 span { color: #38bdf8; }
-    .short-bio { font-size: 0.96rem; color: #cbd5e1; margin-bottom: 16px; max-width: 720px; }
+    .short-bio { font-size: 0.96rem; color: #cbd5e1; margin-bottom: 16px; max-width: 740px; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .btn-main { background: #38bdf8; color: #070b14; font-weight: 700; padding: 10px 22px; border-radius: 10px; font-size: 0.92rem; }
     .btn-whatsapp { background: #22c55e; color: #052e16; font-weight: 700; padding: 10px 22px; border-radius: 10px; font-size: 0.92rem; }
     .btn-sec { border: 1px solid rgba(56, 189, 248, 0.45); color: #ffffff; font-weight: 600; padding: 10px 22px; border-radius: 10px; font-size: 0.92rem; }
     .btn-sec:hover { border-color: #38bdf8; color: #38bdf8; }
 
-    /* Courses Section */
-    .courses-sec { padding: 40px 0 50px; }
+    /* Course Posters Section */
+    .courses-sec { padding: 36px 0 48px; }
     .heading { font-size: 1.85rem; font-weight: 800; color: #ffffff; text-align: center; margin-bottom: 6px; }
-    .sub-heading { font-size: 0.96rem; color: #94a3b8; text-align: center; margin-bottom: 32px; }
+    .sub-heading { font-size: 0.96rem; color: #94a3b8; text-align: center; margin-bottom: 30px; }
 
-    .courses-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+    .courses-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
     .course-card {
       background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.25);
       border-radius: 16px; overflow: hidden; display: flex; flex-direction: column;
-      transition: transform 0.2s, border-color 0.2s;
     }
-    .course-card:hover { transform: translateY(-4px); border-color: #38bdf8; }
-    .course-thumb {
-      width: 100%; height: 185px; position: relative; overflow: hidden;
-      display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px;
+    /* Full Poster Display (Never Crops Poster Text) */
+    .poster-box {
+      width: 100%; background: #060b19;
+      display: flex; align-items: center; justify-content: center;
     }
-    .course-thumb img {
-      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;
+    .poster-box img { width: 100%; height: auto; display: block; }
+    .poster-placeholder {
+      width: 100%; min-height: 170px; padding: 20px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      font-weight: 800; font-size: 1.15rem; color: #ffffff;
     }
-    .thumb-cyber { background: linear-gradient(135deg, #0c4a6e 0%, #0284c7 100%); }
-    .thumb-ai { background: linear-gradient(135deg, #312e81 0%, #4f46e5 100%); }
-    .thumb-media { background: linear-gradient(135deg, #064e3b 0%, #059669 100%); }
-    .thumb-school { background: linear-gradient(135deg, #701a75 0%, #c026d3 100%); }
-    .thumb-label {
-      position: relative; z-index: 1; color: #ffffff; font-weight: 800;
-      font-size: 1.15rem; text-shadow: 0 2px 10px rgba(0,0,0,0.5);
-    }
+    .bg-1 { background: linear-gradient(135deg, #0c4a6e 0%, #0284c7 100%); }
+    .bg-2 { background: linear-gradient(135deg, #312e81 0%, #4f46e5 100%); }
+    .bg-3 { background: linear-gradient(135deg, #064e3b 0%, #059669 100%); }
+    .bg-4 { background: linear-gradient(135deg, #701a75 0%, #c026d3 100%); }
+
     .course-content { padding: 20px; flex: 1; display: flex; flex-direction: column; }
     .course-mode { font-size: 0.75rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 6px; }
     .course-content h3 { font-size: 1.15rem; color: #ffffff; margin-bottom: 8px; }
     .course-content p { font-size: 0.9rem; color: #94a3b8; margin-bottom: 16px; flex: 1; }
-    .enroll-link { font-size: 0.9rem; font-weight: 700; color: #38bdf8; }
+    .enroll-btn {
+      display: inline-block; text-align: center; background: #38bdf8; color: #070b14;
+      font-weight: 700; padding: 10px 16px; border-radius: 10px; font-size: 0.9rem;
+    }
 
     /* Footer */
     footer { background: #03060d; border-top: 1px solid rgba(148, 163, 184, 0.15); padding: 40px 0; text-align: center; }
@@ -97,13 +98,11 @@
       background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.4);
       padding: 12px 22px; border-radius: 12px; font-size: 0.95rem; font-weight: 700; color: #ffffff;
     }
-    .contact-box:hover { border-color: #38bdf8; color: #38bdf8; }
     .links-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 16px 0; }
     .pill {
       padding: 8px 16px; border-radius: 99px; background: #0f172a;
       border: 1px solid rgba(56, 189, 248, 0.35); font-size: 0.86rem; font-weight: 600; color: #e2e8f0;
     }
-    .pill:hover { background: #38bdf8; color: #070b14; }
     .copyright { font-size: 0.8rem; color: #64748b; margin-top: 16px; }
 
     @media (max-width: 640px) {
@@ -116,13 +115,9 @@
 <body>
 
   <header>
-    <div class="container nav-bar">
-      <a href="#about" class="brand">Augustine<span>Shakeel</span></a>
-      <nav class="menu">
-        <a href="#about">About</a>
-        <a href="#courses">Courses</a>
-        <a href="#connect">Connect</a>
-      </nav>
+    <div class="container top-bar">
+      <div class="brand">Augustine<span>Shakeel</span></div>
+      <a href="https://wa.me" target="_blank" class="top-wa">WhatsApp: +92 301 1334748</a>
     </div>
   </header>
 
@@ -130,7 +125,7 @@
     <img src="cover.jpg" alt="Augustine Shakeel Zafar Cover" onerror="this.style.display='none'" />
   </div>
 
-  <section id="about" class="container about-sec">
+  <div class="container about-sec">
     <div class="profile-box">
       <div class="avatar">
         <img src="profile.jpg" alt="Augustine Shakeel Zafar" onerror="this.style.display='none'" />
@@ -140,51 +135,60 @@
         <h1>Augustine <span>Shakeel Zafar</span></h1>
         <p class="short-bio">White Hat Hacker, AI &amp; Digital Media Trainer, Founder at Shakeel Zafar Production, and Media Coordinator at Lahore YMCA — offering practical online (Zoom) and physical training programs.</p>
         <div class="actions">
-          <a href="#courses" class="btn-main">Explore All Courses</a>
           <a href="https://wa.me" target="_blank" class="btn-whatsapp">WhatsApp: +92 301 1334748</a>
-          <a href="mailto:augstineshakeelzafar@gmail.com" class="btn-sec">Email Me</a>
+          <a href="mailto:augstineshakeelzafar@gmail.com" class="btn-sec">Email: augstineshakeelzafar@gmail.com</a>
         </div>
       </div>
     </div>
-  </section>
+  </div>
 
-  <section id="courses" class="container courses-sec">
+  <section class="container courses-sec">
     <h2 class="heading">My Courses &amp; Training Programs</h2>
     <p class="sub-heading">Available Online via Zoom Worldwide &amp; Physical in Lahore, Pakistan.</p>
 
     <div class="courses-grid">
+      <!-- Course 1 Poster -->
       <div class="course-card">
-        <div class="course-thumb thumb-cyber">
-          <img src="course1.jpg" alt="Cybersecurity Course" onerror="this.style.display='none'" />
-          <span class="thumb-label">Cybersecurity &amp; Ethical Hacking</span>
+        <div class="poster-box">
+          <img src="course1.jpg" alt="Cybersecurity & Ethical Hacking Poster" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="poster-placeholder bg-1" style="display:none;">Cybersecurity &amp; Ethical Hacking</div>
         </div>
         <div class="course-content">
           <span class="course-mode">Online &amp; Physical</span>
           <h3>Cybersecurity &amp; Ethical Hacking Essentials</h3>
           <p>Learn mobile &amp; account security, malware protection, and ethical hacking basics.</p>
-          <a href="https://wa.me" target="_blank" class="enroll-link">Enroll on WhatsApp &rarr;</a>
+          <a href="https://wa.me" target="_blank" class="enroll-btn">Enroll on WhatsApp</a>
         </div>
       </div>
 
+      <!-- Course 2 Poster -->
       <div class="course-card">
-        <div class="course-thumb thumb-ai">
-          <img src="course2.jpg" alt="AI Tools & Prompt Engineering" onerror="this.style.display='none'" />
-          <span class="thumb-label">AI Tools &amp; Prompt Engineering</span>
+        <div class="poster-box">
+          <img src="course2.jpg" alt="AI Tools & Prompt Engineering Poster" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="poster-placeholder bg-2" style="display:none;">AI Tools &amp; Prompt Engineering</div>
         </div>
         <div class="course-content">
           <span class="course-mode">Online &amp; Physical</span>
           <h3>AI Tools &amp; Prompt Engineering Mastery</h3>
           <p>Master ChatGPT, Gemini, AI content creation, and modern productivity tools.</p>
-          <a href="https://wa.me" target="_blank" class="enroll-link">Enroll on WhatsApp &rarr;</a>
+          <a href="https://wa.me" target="_blank" class="enroll-btn">Enroll on WhatsApp</a>
         </div>
       </div>
 
+      <!-- Course 3 Poster -->
       <div class="course-card">
-        <div class="course-thumb thumb-media">
-          <img src="course3.jpg" alt="Digital Media & YouTube" onerror="this.style.display='none'" />
-          <span class="thumb-label">Digital Media &amp; YouTube</span>
+        <div class="poster-box">
+          <img src="course3.jpg" alt="Digital Media & YouTube Poster" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="poster-placeholder bg-3" style="display:none;">Digital Media &amp; YouTube</div>
         </div>
         <div class="course-content">
           <span class="course-mode">Online &amp; Physical</span>
           <h3>Digital Media, Live Streaming &amp; Branding</h3>
           <p>Video editing, YouTube channel growth, multi-camera streaming, and branding.</p>
+          <a href="https://wa.me" target="_blank" class="enroll-btn">Enroll on WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- Course 4 Poster -->
+      <div class="course-card">
+        <div class="poster-box">
