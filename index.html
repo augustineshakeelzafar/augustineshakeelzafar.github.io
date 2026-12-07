@@ -53,6 +53,7 @@
     .short-bio { font-size: 0.96rem; color: #cbd5e1; margin-bottom: 16px; max-width: 720px; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn-main { background: #38bdf8; color: #070b14; font-weight: 700; padding: 10px 22px; border-radius: 10px; font-size: 0.92rem; }
+    .btn-whatsapp { background: #22c55e; color: #052e16; font-weight: 700; padding: 10px 22px; border-radius: 10px; font-size: 0.92rem; }
     .btn-sec { border: 1px solid rgba(56, 189, 248, 0.45); color: #ffffff; font-weight: 600; padding: 10px 22px; border-radius: 10px; font-size: 0.92rem; }
     .btn-sec:hover { border-color: #38bdf8; color: #38bdf8; }
 
@@ -90,14 +91,20 @@
     .enroll-link { font-size: 0.9rem; font-weight: 700; color: #38bdf8; }
 
     /* Footer */
-    footer { background: #03060d; border-top: 1px solid rgba(148, 163, 184, 0.15); padding: 36px 0; text-align: center; }
+    footer { background: #03060d; border-top: 1px solid rgba(148, 163, 184, 0.15); padding: 40px 0; text-align: center; }
+    .direct-contact { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 18px 0 22px; }
+    .contact-box {
+      background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.4);
+      padding: 12px 22px; border-radius: 12px; font-size: 0.95rem; font-weight: 700; color: #ffffff;
+    }
+    .contact-box:hover { border-color: #38bdf8; color: #38bdf8; }
     .links-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 16px 0; }
     .pill {
       padding: 8px 16px; border-radius: 99px; background: #0f172a;
       border: 1px solid rgba(56, 189, 248, 0.35); font-size: 0.86rem; font-weight: 600; color: #e2e8f0;
     }
     .pill:hover { background: #38bdf8; color: #070b14; }
-    .copyright { font-size: 0.8rem; color: #64748b; margin-top: 14px; }
+    .copyright { font-size: 0.8rem; color: #64748b; margin-top: 16px; }
 
     @media (max-width: 640px) {
       h1 { font-size: 1.65rem; }
@@ -134,7 +141,8 @@
         <p class="short-bio">White Hat Hacker, AI &amp; Digital Media Trainer, Founder at Shakeel Zafar Production, and Media Coordinator at Lahore YMCA — offering practical online (Zoom) and physical training programs.</p>
         <div class="actions">
           <a href="#courses" class="btn-main">Explore All Courses</a>
-          <a href="#connect" class="btn-sec">Contact &amp; Enroll</a>
+          <a href="https://wa.me" target="_blank" class="btn-whatsapp">WhatsApp: +92 301 1334748</a>
+          <a href="mailto:augstineshakeelzafar@gmail.com" class="btn-sec">Email Me</a>
         </div>
       </div>
     </div>
@@ -154,7 +162,7 @@
           <span class="course-mode">Online &amp; Physical</span>
           <h3>Cybersecurity &amp; Ethical Hacking Essentials</h3>
           <p>Learn mobile &amp; account security, malware protection, and ethical hacking basics.</p>
-          <a href="#connect" class="enroll-link">Enroll Now &rarr;</a>
+          <a href="https://wa.me" target="_blank" class="enroll-link">Enroll on WhatsApp &rarr;</a>
         </div>
       </div>
 
@@ -167,7 +175,7 @@
           <span class="course-mode">Online &amp; Physical</span>
           <h3>AI Tools &amp; Prompt Engineering Mastery</h3>
           <p>Master ChatGPT, Gemini, AI content creation, and modern productivity tools.</p>
-          <a href="#connect" class="enroll-link">Enroll Now &rarr;</a>
+          <a href="https://wa.me" target="_blank" class="enroll-link">Enroll on WhatsApp &rarr;</a>
         </div>
       </div>
 
@@ -180,27 +188,3 @@
           <span class="course-mode">Online &amp; Physical</span>
           <h3>Digital Media, Live Streaming &amp; Branding</h3>
           <p>Video editing, YouTube channel growth, multi-camera streaming, and branding.</p>
-          <a href="#connect" class="enroll-link">Enroll Now &rarr;</a>
-        </div>
-      </div>
-
-      <div class="course-card">
-        <div class="course-thumb thumb-school">
-          <img src="course4.jpg" alt="Digital Safety & AI Workshops" onerror="this.style.display='none'" />
-          <span class="thumb-label">School &amp; Youth Workshops</span>
-        </div>
-        <div class="course-content">
-          <span class="course-mode">On-Site &amp; Virtual</span>
-          <h3>Digital Safety &amp; AI Workshops for Youth</h3>
-          <p>Interactive digital protection &amp; AI awareness sessions for schools, colleges, and youth.</p>
-          <a href="#connect" class="enroll-link">Book Workshop &rarr;</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer id="connect">
-    <div class="container">
-      <h2 class="heading">Connect &amp; Enroll</h2>
-      <p class="sub-heading">Contact for course registration or workshop bookings.</p>
-      <div class="links-wrap">
