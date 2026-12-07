@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Augustine Shakeel Zafar | Cybersecurity & AI Educator | Media Strategist</title>
+  <title>Augustine Shakeel Zafar | Cybersecurity &amp; AI Educator | Media Strategist</title>
   <meta name="description" content="Official portfolio of Augustine Shakeel Zafar — Cybersecurity & AI Educator, White Hat Hacker, Media Strategist, and Founder of Shakeel Zafar Production in Lahore, Pakistan." />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -25,12 +25,12 @@
     .nav-links a:hover { color: #38bdf8; }
 
     /* Cover & Hero */
-   .cover-banner {
-  width: 100%; height: auto;
-  background: #060b19;
-  position: relative; overflow: hidden;
-}
-.cover-banner img { width: 100%; height: auto; display: block; opacity: 1; }
+    .cover-banner {
+      width: 100%; height: auto;
+      background: #060b19;
+      position: relative; overflow: hidden;
+    }
+    .cover-banner img { width: 100%; height: auto; display: block; opacity: 1; }
 
     .hero-section { margin-top: -85px; position: relative; z-index: 10; padding-bottom: 40px; }
     .hero-card {
@@ -75,10 +75,26 @@
     .card p { font-size: 0.92rem; color: #94a3b8; }
     .card-link { display: inline-block; margin-top: 12px; font-size: 0.88rem; font-weight: 700; color: #38bdf8; }
 
-    /* Gallery */
-    .gallery-box { border-radius: 14px; overflow: hidden; border: 1px solid rgba(56, 189, 248, 0.25); background: #0f172a; }
-    .gallery-box img { width: 100%; height: 220px; object-fit: cover; display: block; }
-    .gallery-caption { padding: 14px; font-size: 0.9rem; font-weight: 600; color: #e2e8f0; }
+    /* Photo Gallery & Lightbox */
+    .gallery-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 24px; }
+    .filter-btn { background: #0f172a; color: #cbd5e1; border: 1px solid rgba(56, 189, 248, 0.3); padding: 8px 16px; border-radius: 999px; cursor: pointer; font-size: 0.88rem; font-weight: 600; transition: 0.2s; }
+    .filter-btn.active, .filter-btn:hover { background: #0284c7; color: #ffffff; border-color: #38bdf8; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 22px; }
+    .gallery-card { background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.2); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.2s; }
+    .gallery-card:hover { transform: translateY(-4px); border-color: #38bdf8; }
+    .gallery-card.hidden { display: none; }
+    .gallery-img-wrap { width: 100%; height: 220px; background: #060b19; overflow: hidden; cursor: zoom-in; position: relative; }
+    .gallery-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.3s; }
+    .gallery-card:hover .gallery-img-wrap img { transform: scale(1.03); }
+    .gallery-body { padding: 18px; flex: 1; display: flex; flex-direction: column; }
+    .gallery-badge { display: inline-block; width: fit-content; background: rgba(56, 189, 248, 0.15); color: #38bdf8; font-size: 0.76rem; font-weight: 700; padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; }
+    .gallery-title { font-size: 1.05rem; font-weight: 700; color: #f8fafc; margin-bottom: 8px; }
+    .gallery-caption { font-size: 0.88rem; color: #94a3b8; line-height: 1.6; }
+    #lightboxModal { display: none; position: fixed; inset: 0; background: rgba(2, 6, 23, 0.94); z-index: 9999; align-items: center; justify-content: center; flex-direction: column; padding: 20px; }
+    #lightboxModal.open { display: flex; }
+    #lightboxImg { max-width: 92%; max-height: 76vh; border-radius: 10px; border: 2px solid #38bdf8; }
+    #lightboxCaption { color: #e2e8f0; max-width: 750px; text-align: center; margin-top: 14px; font-size: 0.92rem; line-height: 1.5; }
+    #lightboxClose { position: absolute; top: 18px; right: 26px; font-size: 2rem; color: #f8fafc; cursor: pointer; background: none; border: none; }
 
     /* Footer */
     footer { background: #030712; border-top: 1px solid rgba(148, 163, 184, 0.15); padding: 40px 0; text-align: center; margin-top: 30px; }
@@ -121,68 +137,36 @@
   <div class="container hero-section">
     <div class="hero-card">
       <div class="profile-wrap">
-        <img src="profile.jpg" alt="Augustine Shakeel Zafar" />
+        <img src="profile.jpg" alt="Augustine Shakeel Zafar" onerror="this.style.display='none'" />
       </div>
       <div class="hero-text">
-        <span class="badge">Verified Educator • Trainer • Media Strategist</span>
+        <span class="badge">Verified Digital Identity • Lahore, Pakistan</span>
         <h1>Augustine <span>Shakeel Zafar</span></h1>
-        <p class="subtitle">
-          Cybersecurity &amp; AI Educator • White Hat Hacker • Media Strategist • Founder at <strong>Shakeel Zafar Production</strong>. Conducting <strong>Online &amp; Physical Courses</strong> in Lahore, Pakistan.
-        </p>
+        <p class="subtitle">Cybersecurity &amp; AI Educator • White Hat Hacker • Media Strategist • Founder at Shakeel Zafar Production • Media Coordinator at Lahore YMCA</p>
         <div class="btn-group">
-          <a href="#courses" class="btn-primary">Explore Online &amp; Physical Courses</a>
-          <a href="#recognition" class="btn-outline">International Recognition</a>
+          <a href="#courses" class="btn-primary">Explore Courses</a>
+          <a href="https://google.com" target="_blank" class="btn-outline">Official Google Site</a>
+          <a href="https://wikidata.org" target="_blank" class="btn-outline">Wikidata Q142345125</a>
         </div>
       </div>
     </div>
   </div>
 
   <section id="about" class="container">
-    <div class="card">
-      <span class="card-tag">Biography &amp; Mission</span>
-      <h2 style="font-size:1.55rem; color:#fff; margin:8px 0 12px;">About Augustine Shakeel Zafar</h2>
-      <p style="color:#cbd5e1; margin-bottom:10px;">
-        <strong>Augustine Shakeel Zafar</strong> is a Lahore-based Cybersecurity &amp; AI Educator, White Hat Hacker, Media Strategist, and Founder of <strong>Shakeel Zafar Production</strong>. He trains students, educators, and professionals through practical <strong>online and physical courses</strong> in Artificial Intelligence, Ethical Hacking, Digital Safety, and Media Production.
-      </p>
-      <p style="color:#cbd5e1;">
-        Formerly serving as Media Coordinator and Social Media Officer at <strong>Lahore YMCA</strong>, he introduced the organization's official anthem and led community-wide digital literacy and AI awareness workshops.
-      </p>
+    <h2 class="sec-title">About &amp; Leadership</h2>
+    <p class="sec-sub">Empowering youth, institutions, and organizations across Pakistan and globally through cybersecurity awareness, ethical AI education, and strategic media production.</p>
+    <div class="grid-2">
+      <div class="card">
+        <span class="card-tag">Founder &amp; Educator</span>
+        <h3>Shakeel Zafar Production &amp; Training</h3>
+        <p>Founder of Shakeel Zafar Production and online/physical trainer delivering practical courses in Ethical Hacking, Prompt Engineering, AI Content Creation, and Live Media Production via Zoom worldwide and in-person in Lahore.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Institutional Role</span>
+        <h3>Media Coordinator &amp; Social Media Officer — Lahore YMCA</h3>
+        <p>Introduced Lahore YMCA's official anthem at the 181st Foundation Day (June 4, 2025), spoke at the National Minorities Day Program (August 8, 2025), and served as Resource Person for the 2nd Artificial Intelligence Workshop (May 16, 2026).</p>
+      </div>
     </div>
   </section>
 
   <section id="courses" class="container">
-    <h2 class="sec-title">Online &amp; Physical Training Courses</h2>
-    <p class="sec-sub">Practical, hands-on training available online (Zoom) worldwide and physically in Lahore for students, professionals, and institutions.</p>
-    <div class="grid-2">
-      <div class="card">
-        <span class="card-tag">Online &amp; Physical • Cybersecurity</span>
-        <h3>Cybersecurity &amp; Ethical Hacking Essentials</h3>
-        <p>Learn mobile malware defense, account protection, phishing prevention, social engineering awareness, and White Hat security fundamentals.</p>
-        <a href="#contact" class="card-link">Enroll / Inquire Now →</a>
-      </div>
-      <div class="card">
-        <span class="card-tag">Online &amp; Physical • Artificial Intelligence</span>
-        <h3>AI Tools &amp; Prompt Engineering Mastery</h3>
-        <p>Master ChatGPT, Gemini, and modern AI workflows for education, research, freelancing, and office productivity with ethical AI practices.</p>
-        <a href="#contact" class="card-link">Enroll / Inquire Now →</a>
-      </div>
-      <div class="card">
-        <span class="card-tag">Online &amp; Physical • Media Production</span>
-        <h3>Digital Media, Live Streaming &amp; Branding</h3>
-        <p>Hands-on production training by Shakeel Zafar Production covering video editing, YouTube growth, multi-camera live streaming, and branding.</p>
-        <a href="#contact" class="card-link">Enroll / Inquire Now →</a>
-      </div>
-      <div class="card">
-        <span class="card-tag">On-Site &amp; Virtual • Workshops</span>
-        <h3>Digital Safety Seminars for Schools &amp; Youth</h3>
-        <p>Customized workshops for schools, colleges, churches, and NGOs on cyberbullying prevention, online privacy, and AI literacy.</p>
-        <a href="#contact" class="card-link">Book a Workshop →</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="gallery" class="container">
-    <h2 class="sec-title">Workshops &amp; Media Highlights</h2>
-    <p class="sec-sub">Glimpses from AI &amp; Cybersecurity training sessions and media production events.</p>
-    <div class="grid-3">
-      <div class="gallery-box" id="gal1">
