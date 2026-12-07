@@ -1,509 +1,223 @@
 
-/* ==========================================
-   AUGUSTINE SHAKEEL ZAFAR
-   PROFESSIONAL DESIGN SYSTEM
-   ========================================== */
-
-:root {
-  --bg: #070b14;
-  --surface: #0f172a;
-  --surface-light: #172338;
-  --primary: #38bdf8;
-  --secondary: #22c55e;
-  --text: #f1f5f9;
-  --muted: #94a3b8;
-  --border: #263750;
-  --radius: 16px;
-  --container: 1180px;
-  --shadow: 0 12px 35px rgba(0,0,0,.22);
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 80px;
-}
-
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: Inter, "Segoe UI", system-ui, sans-serif;
-  line-height: 1.65;
-  -webkit-font-smoothing: antialiased;
-}
-
-img {
-  display: block;
-  max-width: 100%;
-  height: auto;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-  transition: color .2s ease, border-color .2s ease;
-}
-
-button,
-a {
-  -webkit-tap-highlight-color: transparent;
-}
-
-a:focus-visible,
-button:focus-visible {
-  outline: 3px solid var(--primary);
-  outline-offset: 4px;
-}
-
-.wrap {
-  width: min(100% - 32px, var(--container));
-  margin-inline: auto;
-}
-
-/* Header */
-
-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(7,11,20,.94);
-  backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--border);
-}
-
-.top {
-  min-height: 68px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-}
-
-.logo {
-  color: var(--primary);
-  font-size: 1.15rem;
-  font-weight: 850;
-  letter-spacing: -.5px;
-}
-
-.logo span {
-  color: white;
-}
-
-.wa-top {
-  background: var(--secondary);
-  color: #052e16;
-  padding: 9px 18px;
-  border-radius: 50px;
-  font-size: .85rem;
-  font-weight: 750;
-  transition: transform .2s ease;
-}
-
-.wa-top:hover {
-  transform: translateY(-2px);
-}
-
-/* Hero */
-
-.hero {
-  padding: 42px 0 22px;
-}
-
-.pbox {
-  background: linear-gradient(135deg, #101c31, #0f172a);
-  border: 1px solid var(--border);
-  border-radius: 22px;
-  padding: clamp(20px, 4vw, 36px);
-  display: flex;
-  align-items: center;
-  gap: 26px;
-  box-shadow: var(--shadow);
-}
-
-.av {
-  width: 116px;
-  height: 116px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  overflow: hidden;
-  border: 3px solid var(--primary);
-  box-shadow: 0 0 25px rgba(56,189,248,.15);
-}
-
-.av img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.info {
-  flex: 1;
-  min-width: 0;
-}
-
-.tag {
-  display: inline-block;
-  background: #0c2d48;
-  color: var(--primary);
-  padding: 5px 13px;
-  border-radius: 30px;
-  font-size: .75rem;
-  font-weight: 750;
-  margin-bottom: 10px;
-}
-
-h1 {
-  color: white;
-  font-size: clamp(1.8rem, 4vw, 2.7rem);
-  line-height: 1.15;
-  letter-spacing: -1px;
-  margin: 0 0 12px;
-}
-
-h1 span {
-  color: var(--primary);
-}
-
-.bio {
-  color: #cbd5e1;
-  max-width: 720px;
-  font-size: .96rem;
-  margin-bottom: 18px;
-}
-
-/* Buttons */
-
-.btns {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.b-wa,
-.b-em {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 11px 19px;
-  border-radius: 9px;
-  font-size: .88rem;
-  font-weight: 750;
-  transition: .2s ease;
-}
-
-.b-wa {
-  background: var(--secondary);
-  color: #052e16;
-}
-
-.b-em {
-  border: 1px solid var(--primary);
-  color: white;
-}
-
-.b-wa:hover,
-.b-em:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--shadow);
-}
-
-/* Sections */
-
-.sec {
-  padding: 52px 0;
-}
-
-h2 {
-  font-size: clamp(1.5rem, 3vw, 2.1rem);
-  color: white;
-  text-align: center;
-  letter-spacing: -.5px;
-  line-height: 1.25;
-  margin: 0 0 10px;
-}
-
-.sub {
-  color: var(--muted);
-  max-width: 700px;
-  margin: 0 auto 28px;
-  text-align: center;
-  font-size: .93rem;
-}
-
-/* Course Grid */
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0,1fr));
-  gap: 18px;
-}
-
-.card {
-  min-width: 0;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  transition: transform .25s ease, border-color .25s ease;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  border-color: var(--primary);
-}
-
-.pbox-img img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-}
-
-.cb {
-  padding: 19px;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-}
-
-.cb h3 {
-  font-size: 1.05rem;
-  line-height: 1.35;
-  color: white;
-  margin: 5px 0 12px;
-}
-
-.dur {
-  color: var(--secondary);
-  font-size: .75rem;
-  font-weight: 750;
-}
-
-.cb ul {
-  list-style: none;
-  padding: 0;
-  margin: 0 0 18px;
-  flex: 1;
-}
-
-.cb li {
-  font-size: .82rem;
-  color: #cbd5e1;
-  padding: 5px 0 5px 18px;
-  position: relative;
-}
-
-.cb li::before {
-  content: "✓";
-  position: absolute;
-  left: 0;
-  color: var(--secondary);
-  font-weight: 800;
-}
-
-.ebtn {
-  display: block;
-  background: var(--secondary);
-  color: #052e16;
-  text-align: center;
-  font-size: .86rem;
-  font-weight: 800;
-  padding: 11px;
-  border-radius: 9px;
-  transition: .2s ease;
-}
-
-.ebtn:hover {
-  filter: brightness(1.1);
-}
-
-/* Medium Articles */
-
-.art-sec {
-  padding: 45px 0 55px;
-}
-
-.art-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0,1fr));
-  gap: 22px;
-}
-
-.art-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  transition: transform .25s ease;
-}
-
-.art-card:hover {
-  transform: translateY(-4px);
-}
-
-.art-thumb {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  background: var(--surface-light);
-}
-
-.art-body {
-  padding: 20px;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-}
-
-.art-date {
-  color: var(--primary);
-  font-size: .76rem;
-  font-weight: 750;
-}
-
-.art-body h3 {
-  color: white;
-  font-size: 1.12rem;
-  line-height: 1.4;
-  margin: 9px 0;
-}
-
-.art-desc {
-  color: var(--muted);
-  font-size: .88rem;
-  margin-bottom: 18px;
-}
-
-.art-link {
-  color: var(--primary);
-  font-weight: 750;
-}
-
-/* Official Ecosystem */
-
-.eco-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0,1fr));
-  gap: 14px;
-}
-
-.eco-card {
-  display: block;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 17px;
-  transition: .2s ease;
-}
-
-.eco-card:hover {
-  border-color: var(--primary);
-  background: var(--surface-light);
-  transform: translateY(-3px);
-}
-
-.eco-card strong {
-  display: block;
-  color: var(--primary);
-  font-size: .94rem;
-}
-
-.eco-card span {
-  display: block;
-  color: var(--muted);
-  font-size: .78rem;
-  margin-top: 4px;
-}
-
-/* Footer */
-
-footer {
-  background: #03060d;
-  border-top: 1px solid var(--border);
-  padding: 42px 0;
-  text-align: center;
-}
-
-.flinks {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-  margin: 20px 0;
-}
-
-.fpill {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  padding: 7px 14px;
-  border-radius: 30px;
-  color: #cbd5e1;
-  font-size: .8rem;
-}
-
-.cp {
-  color: #64748b;
-  font-size: .78rem;
-  margin-top: 20px;
-}
-
-/* Responsive Design */
-
-@media (max-width: 960px) {
-  .grid,
-  .eco-grid {
-    grid-template-columns: repeat(2, minmax(0,1fr));
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Essential Metadata -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b14">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="Augustine Shakeel Zafar">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- Google Search Console -->
+  <!-- Replace with your actual verification tag -->
+  <!-- GOOGLE_SITE_VERIFICATION_TAG_HERE -->
+
+  <!-- Primary SEO -->
+  <title>Augustine Shakeel Zafar | Cybersecurity, AI & Digital Media Educator</title>
+
+  <meta
+    name="description"
+    content="Meet Augustine Shakeel Zafar, Cybersecurity and AI Educator, White Hat Hacker, Media Strategist and Founder of Shakeel Zafar Production. Explore professional courses in AI, cybersecurity, digital media and technology."
+  >
+
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <link rel="canonical" href="https://augustineshakeelzafar.github.io/">
+
+  <!-- Geographic Information -->
+  <meta name="geo.region" content="PK-PB">
+  <meta name="geo.placename" content="Lahore, Pakistan">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Augustine Shakeel Zafar">
+
+  <meta property="og:title" content="Augustine Shakeel Zafar | Cybersecurity & AI Educator">
+
+  <meta
+    property="og:description"
+    content="Explore cybersecurity, artificial intelligence, ethical hacking, digital media education and professional training by Augustine Shakeel Zafar."
+  >
+
+  <meta property="og:url" content="https://augustineshakeelzafar.github.io/">
+
+  <!-- Add your actual uploaded cover image URL -->
+  <!-- <meta property="og:image" content="YOUR_ACTUAL_IMAGE_URL"> -->
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Augustine Shakeel Zafar | Cybersecurity & AI Educator">
+  <meta
+    name="twitter:description"
+    content="Cybersecurity, AI education, ethical hacking and digital media training in Lahore, Pakistan and online."
+  >
+
+  <!-- Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://medium.com">
+
+  <!-- RSS Discovery -->
+  <link
+    rel="alternate"
+    type="application/rss+xml"
+    title="Augustine Shakeel Zafar - Medium Articles"
+    href="https://medium.com/feed/@augustineshakeel"
+  >
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://augustineshakeelzafar.github.io/#website",
+        "url": "https://augustineshakeelzafar.github.io/",
+        "name": "Augustine Shakeel Zafar",
+        "publisher": {
+          "@id": "https://augustineshakeelzafar.github.io/#organization"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://augustineshakeelzafar.github.io/#person",
+        "name": "Augustine Shakeel Zafar",
+        "alternateName": "Augustine Shakeel",
+        "url": "https://augustineshakeelzafar.github.io/",
+        "jobTitle": [
+          "Cybersecurity & AI Educator",
+          "Media Strategist",
+          "White Hat Hacker",
+          "Digital Content Creator"
+        ],
+        "description": "Cybersecurity and AI Educator, Media Strategist, White Hat Hacker and Digital Content Creator based in Lahore, Pakistan.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Lahore",
+          "postalCode": "54000",
+          "addressCountry": "PK"
+        },
+        "worksFor": {
+          "@id": "https://augustineshakeelzafar.github.io/#organization"
+        },
+        "sameAs": [
+          "https://sites.google.com/view/augustineshakeelzafar/home",
+          "https://about.me/augustineshakeelzafar",
+          "https://www.wikidata.org/wiki/Q142345125",
+          "https://medium.com/@augustineshakeel",
+          "https://pk.linkedin.com/in/augustine-shakeel-zafar-454064356",
+          "https://www.youtube.com/@augustineshakeelzafar",
+          "https://www.instagram.com/augustineshakeel/",
+          "https://www.facebook.com/augustineshakeel/"
+        ],
+        "knowsAbout": [
+          "Cybersecurity",
+          "Artificial Intelligence",
+          "Ethical Hacking",
+          "Digital Safety",
+          "Media Strategy",
+          "Video Editing",
+          "Digital Content Creation",
+          "Prompt Engineering",
+          "Personal Digital Branding"
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://augustineshakeelzafar.github.io/#organization",
+        "name": "Shakeel Zafar Production",
+        "url": "https://augustineshakeelzafar.github.io/",
+        "founder": {
+          "@id": "https://augustineshakeelzafar.github.io/#person"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://augustineshakeelzafar.github.io/#courses",
+        "name": "Professional Courses by Augustine Shakeel Zafar",
+        "numberOfItems": 8,
+        "itemListOrder": "https://schema.org/ItemListUnordered",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Course",
+              "name": "Cybersecurity & Ethical Hacking",
+              "description": "Practical learning in cybersecurity, network security, malware awareness and ethical hacking."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Course",
+              "name": "AI Tools & Prompt Engineering",
+              "description": "Artificial intelligence tools, prompt engineering, AI content creation and workflows."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Course",
+              "name": "YouTube Automation & Content Creation",
+              "description": "YouTube channel development, content creation, optimization and SEO."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "Course",
+              "name": "Video Editing & Live Streaming",
+              "description": "Video editing, production and multi-camera live streaming."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "Course",
+              "name": "Graphic Designing & AI Visual Branding",
+              "description": "Graphic design, visual communication and AI-assisted branding."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "Course",
+              "name": "Social Media Marketing & Personal Branding",
+              "description": "Social media strategy, digital marketing, SEO and personal branding."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "Course",
+              "name": "Freelancing, Website Building & AI Earning",
+              "description": "Freelancing skills, website development and AI-assisted digital workflows."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "Course",
+              "name": "Digital Safety & AI Bootcamps for Youth",
+              "description": "Digital safety and responsible AI awareness programs for young people and educational institutions."
+            }
+          }
+        ]
+      }
+    ]
   }
-}
-
-@media (max-width: 640px) {
-  .top {
-    min-height: 60px;
-  }
-
-  .hero {
-    padding-top: 24px;
-  }
-
-  .pbox {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .btns {
-    justify-content: center;
-  }
-
-  .grid,
-  .art-grid,
-  .eco-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .sec {
-    padding: 36px 0;
-  }
-
-  .art-thumb {
-    height: 190px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    transition-duration: .01ms !important;
-    animation-duration: .01ms !important;
-  }
-}
+  </script>
+</head>
