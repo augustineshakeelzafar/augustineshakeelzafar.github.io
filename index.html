@@ -56,12 +56,12 @@
     .btn-sec { border: 1px solid rgba(56, 189, 248, 0.45); color: #ffffff; font-weight: 600; padding: 10px 22px; border-radius: 10px; font-size: 0.92rem; }
     .btn-sec:hover { border-color: #38bdf8; color: #38bdf8; }
 
-    /* Detailed Courses Section */
+    /* Detailed Courses 2x2 Grid */
     .courses-sec { padding: 36px 0 50px; }
     .heading { font-size: 1.85rem; font-weight: 800; color: #ffffff; text-align: center; margin-bottom: 6px; }
     .sub-heading { font-size: 0.96rem; color: #94a3b8; text-align: center; margin-bottom: 34px; }
 
-    .courses-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 28px; }
+    .courses-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
     .course-card {
       background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.28);
       border-radius: 18px; overflow: hidden; display: flex; flex-direction: column;
@@ -73,34 +73,34 @@
     }
     .poster-box img { width: 100%; height: auto; display: block; }
     .poster-placeholder {
-      width: 100%; min-height: 180px; padding: 24px;
+      width: 100%; min-height: 155px; padding: 20px;
       display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
       color: #ffffff;
     }
-    .poster-placeholder span { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1px; opacity: 0.85; margin-bottom: 6px; font-weight: 700; }
-    .poster-placeholder strong { font-size: 1.35rem; font-weight: 800; }
+    .poster-placeholder span { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 1px; opacity: 0.85; margin-bottom: 6px; font-weight: 700; }
+    .poster-placeholder strong { font-size: 1.25rem; font-weight: 800; }
     .bg-1 { background: linear-gradient(135deg, #0c4a6e 0%, #0284c7 100%); }
     .bg-2 { background: linear-gradient(135deg, #312e81 0%, #4f46e5 100%); }
     .bg-3 { background: linear-gradient(135deg, #064e3b 0%, #059669 100%); }
     .bg-4 { background: linear-gradient(135deg, #701a75 0%, #c026d3 100%); }
 
-    .course-content { padding: 24px 26px; flex: 1; display: flex; flex-direction: column; }
+    .course-content { padding: 22px 24px; flex: 1; display: flex; flex-direction: column; }
     .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
     .meta-badge {
       background: rgba(56, 189, 248, 0.14); color: #38bdf8;
-      font-size: 0.76rem; font-weight: 700; padding: 4px 10px; border-radius: 6px;
+      font-size: 0.75rem; font-weight: 700; padding: 4px 10px; border-radius: 6px;
     }
-    .course-content h3 { font-size: 1.32rem; color: #ffffff; margin-bottom: 10px; }
-    .course-desc { font-size: 0.93rem; color: #cbd5e1; margin-bottom: 16px; }
+    .course-content h3 { font-size: 1.25rem; color: #ffffff; margin-bottom: 8px; }
+    .course-desc { font-size: 0.91rem; color: #cbd5e1; margin-bottom: 14px; }
 
     .syllabus-box {
       background: #070b14; border: 1px solid rgba(148, 163, 184, 0.16);
-      border-radius: 12px; padding: 14px 18px; margin-bottom: 18px; flex: 1;
+      border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; flex: 1;
     }
-    .syllabus-title { font-size: 0.82rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 8px; }
+    .syllabus-title { font-size: 0.8rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 8px; }
     .syllabus-list { list-style: none; }
     .syllabus-list li {
-      font-size: 0.89rem; color: #cbd5e1; padding: 4px 0 4px 18px; position: relative;
+      font-size: 0.87rem; color: #cbd5e1; padding: 4px 0 4px 18px; position: relative;
     }
     .syllabus-list li::before {
       content: "✓"; position: absolute; left: 0; color: #22c55e; font-weight: 800;
@@ -113,7 +113,7 @@
     .cert-note { font-size: 0.82rem; color: #94a3b8; font-weight: 600; }
     .enroll-btn {
       background: #22c55e; color: #052e16; font-weight: 700;
-      padding: 11px 20px; border-radius: 10px; font-size: 0.92rem; display: inline-block;
+      padding: 10px 18px; border-radius: 10px; font-size: 0.9rem; display: inline-block;
     }
 
     /* Footer */
@@ -130,7 +130,7 @@
     }
     .copyright { font-size: 0.8rem; color: #64748b; margin-top: 16px; }
 
-    @media (max-width: 640px) {
+    @media (max-width: 768px) {
       .courses-grid { grid-template-columns: 1fr; }
       h1 { font-size: 1.65rem; }
       .profile-box { justify-content: center; text-align: center; }
@@ -186,7 +186,6 @@
           <div class="meta-row">
             <span class="meta-badge">Online (Zoom) &amp; Physical</span>
             <span class="meta-badge">Beginner to Intermediate</span>
-            <span class="meta-badge">Practical Labs</span>
           </div>
           <h3>Cybersecurity &amp; Ethical Hacking Essentials</h3>
           <p class="course-desc">Protect your personal devices, social media accounts, and organizational data from hackers, phishing attacks, and mobile spyware.</p>
@@ -197,3 +196,5 @@
               <li>Two-Factor Authentication (2FA) &amp; Account Hardening</li>
               <li>Phishing, Social Engineering &amp; Scam Prevention</li>
               <li>Wi-Fi Security, Safe Browsing &amp; Privacy Tools</li>
+              <li>Ethical Hacking Fundamentals &amp; Digital Forensics Intro</li>
+            </ul>
