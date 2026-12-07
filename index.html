@@ -4,155 +4,74 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Augustine Shakeel Zafar | Courses &amp; Training</title>
-  <meta name="description" content="Official Courses & Training by Augustine Shakeel Zafar — Cybersecurity & AI Educator, Ethical Hacker, and Founder of Shakeel Zafar Production in Lahore, Pakistan." />
+  <meta name="description" content="Courses & Training by Augustine Shakeel Zafar — Cybersecurity & AI Educator, Ethical Hacker, and Founder of Shakeel Zafar Production in Lahore, Pakistan." />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
     body { background: #070b14; color: #e2e8f0; line-height: 1.6; }
     a { text-decoration: none; color: inherit; }
     .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-
-    /* Top Bar */
-    header {
-      background: #070b14;
-      border-bottom: 1px solid rgba(56, 189, 248, 0.2);
-    }
+    header { background: #070b14; border-bottom: 1px solid rgba(56, 189, 248, 0.2); }
     .top-bar { display: flex; justify-content: space-between; align-items: center; height: 62px; }
     .brand { font-size: 1.25rem; font-weight: 800; color: #38bdf8; }
     .brand span { color: #ffffff; }
-    .top-wa {
-      background: #22c55e; color: #052e16; font-weight: 700;
-      padding: 8px 16px; border-radius: 99px; font-size: 0.86rem;
-    }
-
-    /* Cover Banner */
+    .top-wa { background: #22c55e; color: #052e16; font-weight: 700; padding: 8px 16px; border-radius: 99px; font-size: 0.86rem; }
     .cover-wrap { width: 100%; background: #070b14; }
     .cover-wrap img { width: 100%; height: auto; display: block; }
-
-    /* Short Intro Box */
     .about-sec { padding: 28px 0 14px; }
-    .profile-box {
-      background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.28);
-      border-radius: 18px; padding: 26px 30px;
-      display: flex; flex-wrap: wrap; align-items: center; gap: 24px;
-    }
-    .avatar {
-      width: 115px; height: 115px; border-radius: 50%;
-      border: 3px solid #38bdf8; overflow: hidden; flex-shrink: 0;
-    }
+    .profile-box { background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.28); border-radius: 18px; padding: 26px 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
+    .avatar { width: 115px; height: 115px; border-radius: 50%; border: 3px solid #38bdf8; overflow: hidden; flex-shrink: 0; }
     .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .info { flex: 1; min-width: 250px; }
-    .tag {
-      display: inline-block; font-size: 0.75rem; font-weight: 700;
-      color: #38bdf8; background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      padding: 4px 12px; border-radius: 99px; margin-bottom: 8px;
-    }
+    .tag { display: inline-block; font-size: 0.75rem; font-weight: 700; color: #38bdf8; background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.3); padding: 4px 12px; border-radius: 99px; margin-bottom: 8px; }
     h1 { font-size: 2rem; font-weight: 800; color: #ffffff; margin-bottom: 6px; }
     h1 span { color: #38bdf8; }
     .short-bio { font-size: 0.96rem; color: #cbd5e1; margin-bottom: 16px; max-width: 740px; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn-whatsapp { background: #22c55e; color: #052e16; font-weight: 700; padding: 10px 22px; border-radius: 10px; font-size: 0.92rem; }
     .btn-sec { border: 1px solid rgba(56, 189, 248, 0.45); color: #ffffff; font-weight: 600; padding: 10px 22px; border-radius: 10px; font-size: 0.92rem; }
-    .btn-sec:hover { border-color: #38bdf8; color: #38bdf8; }
-
-    /* Detailed Courses 2x2 Grid */
     .courses-sec { padding: 36px 0 50px; }
     .heading { font-size: 1.85rem; font-weight: 800; color: #ffffff; text-align: center; margin-bottom: 6px; }
     .sub-heading { font-size: 0.96rem; color: #94a3b8; text-align: center; margin-bottom: 34px; }
-
     .courses-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
-    .course-card {
-      background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.28);
-      border-radius: 18px; overflow: hidden; display: flex; flex-direction: column;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
-    }
+    .course-card { background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.28); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; }
     .poster-box { width: 100%; background: #060b19; }
     .poster-box img { width: 100%; height: auto; display: block; }
-    .poster-placeholder {
-      width: 100%; min-height: 150px; padding: 20px;
-      display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
-      color: #ffffff;
-    }
-    .poster-placeholder span { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 1px; opacity: 0.85; margin-bottom: 6px; font-weight: 700; }
-    .poster-placeholder strong { font-size: 1.25rem; font-weight: 800; }
-    .bg-1 { background: linear-gradient(135deg, #0c4a6e 0%, #0284c7 100%); }
-    .bg-2 { background: linear-gradient(135deg, #312e81 0%, #4f46e5 100%); }
-    .bg-3 { background: linear-gradient(135deg, #064e3b 0%, #059669 100%); }
-    .bg-4 { background: linear-gradient(135deg, #701a75 0%, #c026d3 100%); }
-
-    .course-content { padding: 22px 24px; flex: 1; display: flex; flex-direction: column; }
-    .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
-    .meta-badge {
-      background: rgba(56, 189, 248, 0.14); color: #38bdf8;
-      font-size: 0.75rem; font-weight: 700; padding: 4px 10px; border-radius: 6px;
-    }
-    .course-content h3 { font-size: 1.25rem; color: #ffffff; margin-bottom: 8px; }
-    .course-desc { font-size: 0.91rem; color: #cbd5e1; margin-bottom: 14px; }
-
-    .syllabus-box {
-      background: #070b14; border: 1px solid rgba(148, 163, 184, 0.16);
-      border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; flex: 1;
-    }
-    .syllabus-title { font-size: 0.8rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 8px; }
+    .poster-placeholder { width: 100%; min-height: 145px; padding: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: #ffffff; }
+    .poster-placeholder span { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; opacity: 0.85; margin-bottom: 6px; font-weight: 700; }
+    .poster-placeholder strong { font-size: 1.2rem; font-weight: 800; }
+    .bg-1 { background: linear-gradient(135deg, #0c4a6e, #0284c7); }
+    .bg-2 { background: linear-gradient(135deg, #312e81, #4f46e5); }
+    .bg-3 { background: linear-gradient(135deg, #064e3b, #059669); }
+    .bg-4 { background: linear-gradient(135deg, #701a75, #c026d3); }
+    .course-content { padding: 22px; flex: 1; display: flex; flex-direction: column; }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .meta-badge { background: rgba(56, 189, 248, 0.14); color: #38bdf8; font-size: 0.74rem; font-weight: 700; padding: 4px 10px; border-radius: 6px; }
+    .course-content h3 { font-size: 1.22rem; color: #ffffff; margin-bottom: 8px; }
+    .course-desc { font-size: 0.9rem; color: #cbd5e1; margin-bottom: 14px; }
+    .syllabus-box { background: #070b14; border: 1px solid rgba(148, 163, 184, 0.16); border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; flex: 1; }
+    .syllabus-title { font-size: 0.78rem; font-weight: 700; color: #38bdf8; text-transform: uppercase; margin-bottom: 8px; }
     .syllabus-list { list-style: none; }
-    .syllabus-list li {
-      font-size: 0.87rem; color: #cbd5e1; padding: 4px 0 4px 18px; position: relative;
-    }
-    .syllabus-list li::before {
-      content: "✓"; position: absolute; left: 0; color: #22c55e; font-weight: 800;
-    }
-
-    .course-footer {
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-      gap: 12px; padding-top: 14px; border-top: 1px solid rgba(148, 163, 184, 0.15);
-    }
+    .syllabus-list li { font-size: 0.86rem; color: #cbd5e1; padding: 3px 0 3px 18px; position: relative; }
+    .syllabus-list li::before { content: "✓"; position: absolute; left: 0; color: #22c55e; font-weight: 800; }
+    .course-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; border-top: 1px solid rgba(148, 163, 184, 0.15); }
     .cert-note { font-size: 0.82rem; color: #94a3b8; font-weight: 600; }
-    .enroll-btn {
-      background: #22c55e; color: #052e16; font-weight: 700;
-      padding: 10px 18px; border-radius: 10px; font-size: 0.9rem; display: inline-block;
-    }
-
-    /* Footer */
-    footer { background: #03060d; border-top: 1px solid rgba(148, 163, 184, 0.15); padding: 40px 0; text-align: center; }
-    .direct-contact { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 18px 0 22px; }
-    .contact-box {
-      background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.4);
-      padding: 12px 22px; border-radius: 12px; font-size: 0.95rem; font-weight: 700; color: #ffffff;
-    }
+    .enroll-btn { background: #22c55e; color: #052e16; font-weight: 700; padding: 10px 18px; border-radius: 10px; font-size: 0.88rem; }
+    footer { background: #03060d; border-top: 1px solid rgba(148, 163, 184, 0.15); padding: 38px 0; text-align: center; }
+    .direct-contact { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 16px 0 20px; }
+    .contact-box { background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.4); padding: 12px 20px; border-radius: 12px; font-size: 0.94rem; font-weight: 700; color: #ffffff; }
     .links-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 16px 0; }
-    .pill {
-      padding: 8px 16px; border-radius: 99px; background: #0f172a;
-      border: 1px solid rgba(56, 189, 248, 0.35); font-size: 0.86rem; font-weight: 600; color: #e2e8f0;
-    }
-    .copyright { font-size: 0.8rem; color: #64748b; margin-top: 16px; }
-
-    @media (max-width: 768px) {
-      .courses-grid { grid-template-columns: 1fr; }
-      h1 { font-size: 1.65rem; }
-      .profile-box { justify-content: center; text-align: center; }
-      .actions { justify-content: center; }
-    }
+    .pill { padding: 8px 16px; border-radius: 99px; background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.35); font-size: 0.85rem; font-weight: 600; color: #e2e8f0; }
+    .copyright { font-size: 0.8rem; color: #64748b; margin-top: 14px; }
+    @media (max-width: 768px) { .courses-grid { grid-template-columns: 1fr; } h1 { font-size: 1.65rem; } .profile-box { justify-content: center; text-align: center; } .actions { justify-content: center; } }
   </style>
 </head>
 <body>
-
-  <header>
-    <div class="container top-bar">
-      <div class="brand">Augustine<span>Shakeel</span></div>
-      <a href="https://wa.me" target="_blank" class="top-wa">WhatsApp: +92 301 1334748</a>
-    </div>
-  </header>
-
-  <div class="cover-wrap">
-    <img src="cover.jpg" alt="Augustine Shakeel Zafar Cover" onerror="this.style.display='none'" />
-  </div>
-
+  <header><div class="container top-bar"><div class="brand">Augustine<span>Shakeel</span></div><a href="https://wa.me" target="_blank" class="top-wa">WhatsApp: +92 301 1334748</a></div></header>
+  <div class="cover-wrap"><img src="cover.jpg" alt="Cover" onerror="this.style.display='none'" /></div>
   <div class="container about-sec">
     <div class="profile-box">
-      <div class="avatar">
-        <img src="profile.jpg" alt="Augustine Shakeel Zafar" onerror="this.style.display='none'" />
-      </div>
+      <div class="avatar"><img src="profile.jpg" alt="Augustine Shakeel Zafar" onerror="this.style.display='none'" /></div>
       <div class="info">
         <span class="tag">Cybersecurity &amp; AI Educator • Lahore, Pakistan</span>
         <h1>Augustine <span>Shakeel Zafar</span></h1>
@@ -164,36 +83,22 @@
       </div>
     </div>
   </div>
-
   <section class="container courses-sec">
     <h2 class="heading">Detailed Courses &amp; Training Programs</h2>
     <p class="sub-heading">Practical hands-on training available Online via Zoom Worldwide &amp; Physical in Lahore, Pakistan.</p>
-
     <div class="courses-grid">
-      <!-- COURSE 1 -->
       <div class="course-card">
-        <div class="poster-box">
-          <img src="course1.jpg" alt="Cybersecurity & Ethical Hacking Poster" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-          <div class="poster-placeholder bg-1" style="display:none;">
-            <span>Course 01 • Security Track</span>
-            <strong>Cybersecurity &amp; Ethical Hacking Essentials</strong>
-          </div>
-        </div>
+        <div class="poster-box"><img src="course1.jpg" alt="Cybersecurity Poster" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" /><div class="poster-placeholder bg-1" style="display:none"><span>Course 01 • Security Track</span><strong>Cybersecurity &amp; Ethical Hacking Essentials</strong></div></div>
         <div class="course-content">
-          <div class="meta-row">
-            <span class="meta-badge">Online (Zoom) &amp; Physical</span>
-            <span class="meta-badge">Beginner to Intermediate</span>
-          </div>
+          <div class="meta-row"><span class="meta-badge">Online (Zoom) &amp; Physical</span><span class="meta-badge">Beginner to Intermediate</span></div>
           <h3>Cybersecurity &amp; Ethical Hacking Essentials</h3>
           <p class="course-desc">Protect your personal devices, social media accounts, and organizational data from hackers, phishing attacks, and mobile spyware.</p>
-          <div class="syllabus-box">
-            <div class="syllabus-title">What You Will Learn:</div>
-            <ul class="syllabus-list">
-              <li>Android &amp; iPhone Malware / Spyware (RAT) Detection &amp; Removal</li>
-              <li>Two-Factor Authentication (2FA) &amp; Account Hardening</li>
-              <li>Phishing, Social Engineering &amp; Scam Prevention</li>
-              <li>Wi-Fi Security, Safe Browsing &amp; Privacy Tools</li>
-              <li>Ethical Hacking Fundamentals &amp; Digital Forensics Intro</li>
-            </ul>
-          </div>
-          <div class="course-footer">
+          <div class="syllabus-box"><div class="syllabus-title">What You Will Learn:</div><ul class="syllabus-list"><li>Android &amp; iPhone Malware / Spyware (RAT) Detection &amp; Removal</li><li>Two-Factor Authentication (2FA) &amp; Account Hardening</li><li>Phishing, Social Engineering &amp; Scam Prevention</li><li>Wi-Fi Security, Safe Browsing &amp; Privacy Tools</li><li>Ethical Hacking Fundamentals &amp; Digital Forensics Intro</li></ul></div>
+          <div class="course-footer"><span class="cert-note">Certificate Included</span><a href="https://wa.me" target="_blank" class="enroll-btn">Enroll on WhatsApp &rarr;</a></div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="poster-box"><img src="course2.jpg" alt="AI Poster" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" /><div class="poster-placeholder bg-2" style="display:none"><span>Course 02 • Artificial Intelligence</span><strong>AI Tools &amp; Prompt Engineering Mastery</strong></div></div>
+        <div class="course-content">
+          <div class="meta-row"><span class="meta-badge">Online (Zoom) &amp; Physical</span><span class="meta-badge">All Levels</span></div>
+          <h3>AI Tools &amp; Prompt Engineering Mastery</h3>
